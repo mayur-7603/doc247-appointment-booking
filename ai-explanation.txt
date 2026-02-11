@@ -1,1 +1,5 @@
-git add .
+AI-Assisted Development Explanation
+
+I used ChatGPT as an AI tool to assist in generating the JavaScript validation logic for the Doc247 Appointment Booking form. The AI helped structure the input validation process, including checking for required fields and validating the email format using a regular expression.
+
+After receiving the generated code, I reviewed and understood each part of the logic before integrating it into my project. I tested the validation to ensure it worked correctly and made adjustments where necessary.
