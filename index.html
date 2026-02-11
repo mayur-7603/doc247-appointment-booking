@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Doc247 Appointment Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Doc247 Appointment Booking</h2>
+
+    <form id="appointmentForm">
+
+        <label>Patient Name:</label>
+        <input type="text" id="name" placeholder="Enter full name">
+
+        <label>Email:</label>
+        <input type="email" id="email" placeholder="Enter email address">
+
+        <label>Contact Number:</label>
+        <input type="tel" id="phone" placeholder="Enter contact number">
+
+        <label>Preferred Date:</label>
+        <input type="date" id="date">
+
+        <label>Preferred Time:</label>
+        <input type="time" id="time">
+
+        <label>Doctor Specialty:</label>
+        <select id="specialty">
+            <option value="">Select</option>
+            <option>General Physician</option>
+            <option>Cardiologist</option>
+            <option>Dermatologist</option>
+            <option>Orthopedic</option>
+        </select>
+
+        <button type="submit">Book Appointment</button>
+    </form>
+
+    <p id="message"></p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
